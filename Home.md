@@ -1,9 +1,9 @@
 # React app -tietokilpailun vaiheet
 1. Tein sovelluksen syksyllä 2021 Codebootcamp-kurssin yhteydessä.
 2. Silloin tein sovellukselle myös API:n (.NET), joka toimi paikallisesti kuten myös React.
-3. Halusin myöhemmin julkaista React-demon ilman APIa, joten API:n tilalle päätin laittaa json-tiedoston.
-4. Kun aloin muokata sovellustani, huomasin, ettei se enää toiminutkaan. Kehitysympäristöön oli tullut muutoksia.
-5. Asensin Reactin uudestaan eri kansioon. Ohjeita löytyy sivuilta https://reactjs.org/docs/create-a-new-react-app.html.
+3. Halusin myöhemmin julkaista React-demon ilman APIa, joten API:n tilalle päätin laittaa JSON-tiedoston.
+4. Kun aloin muokata sovellustani, huomasin, ettei se enää toiminutkaan. Kehitysympäristöön oli tullut muutoksia (node, npm). 
+5. Asensin Reactin uudestaan eri kansioon. Ohjeita asentamiseen löytyy sivuilta https://reactjs.org/docs/create-a-new-react-app.html.
 6. Kopioin tekemäni komponentit uuteen sovellukseen ja tein virheilmoitusten ehdottamia muutoksia.
 7. Virheilmoitukset koskivat pääasiassa html-elementtejä. Esimerkiksi tbodyn sisällä oli `<p>`-elementti, joka ei ole sen lapsi. Lisäksi class piti olla className.
 8. Seuraavaksi ryhdyin tutkimaan, miten saan sovelluksen hakemaan tietokilpailukysymykset APIn sijaan tiedostosta mahdollisemman vähillä muutoksilla.
