@@ -12,6 +12,6 @@
 11. Tähän halusin löytää yksinkertaisen CSS:ää hyödyntävän ratkaisun. 
 12. Lopulta löysinkin mieleiseni ratkaisun: `document.getElementById("submit").disabled = true;` lisätään käyttäjän vastauksia käsittelevään koodin loppuun ja submit-painikkeelle id="submit". Sitten vielä CSS-tiedostoon `.submit:disabled {opacity: 0.7; cursor: not-allowed;}`
 13. Nyt sovellus piti vielä julkaista. Muutaman yrityksen jälkeen sovellus alkoi toimia githubissa. Ohjeet löytyivät täältä https://create-react-app.dev/docs/deployment/
-14. Sovellus on demo ja sisältää vain kymmenen kysymystä. 
+14. Sovellus on demo ja sisältää vain kymmenen kysymystä. Mikäli kysyksiä olisi enemmän, satunnainen otos olisi tarpeen. 
 
 
