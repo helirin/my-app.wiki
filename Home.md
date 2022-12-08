@@ -1,5 +1,5 @@
 ## React app -tietokilpailun vaiheet
-1. Tein alkuperäisen sovelluksen syksyllä 2021 Codebootcamp-kurssin yhteydessä. Sen vaiheita en enää kovin tarkkaan muista. 
+1. Tein alkuperäisen sovelluksen syksyllä 2021 Codebootcamp-kurssin yhteydessä. Sen vaiheita en enää tarkkaan muista. 
 2. Silloin tein sovellukselle myös API:n (.NET), joka toimi paikallisesti kuten myös React.
 3. Halusin myöhemmin julkaista React-demon ilman APIa, joten API:n tilalle päätin laittaa JSON-tiedoston.
 4. Kun aloin muokata sovellustani, huomasin, ettei se enää toiminutkaan. Kehitysympäristöön oli tullut muutoksia (node, npm). 
